@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Lapisan 1: Ikon Pemindai QR Digital -->
+    <item android:drawable="@drawable/ic_presensi_digital" />
+
+    <!-- Lapisan 2: Logo SMKN 1 Purwoasri disisipkan di tengah pemindai -->
+    <item
+        android:drawable="@drawable/logo_sekolah"
+        android:width="30dp"
+        android:height="30dp"
+        android:gravity="center" />
+</layer-list>
